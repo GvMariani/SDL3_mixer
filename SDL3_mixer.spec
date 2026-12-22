@@ -1,28 +1,28 @@
-%define		apiver    3
-%define		major     0
-%define		libname   %mklibname SDL%{apiver}_mixer %{major}
-%define		develname %mklibname SDL%{apiver}_mixer -d
+%define	apiver    3
+%define	major     0
+%define	libname   %mklibname SDL%{apiver}_mixer %{major}
+%define	develname %mklibname SDL%{apiver}_mixer -d
 
-Summary:		Simple DirectMedia Layer 3 - mixer
+Summary:	Simple DirectMedia Layer 3 - mixer
 Name:		SDL3_mixer
-Version:		3.2.4
-Release:		1
-License:		zlib
+Version:	3.2.6
+Release:	1
+License:	Zlib
 Group:	System/Libraries
-Url:		https://github.com/libsdl-org/SDL_mixer
+Url:	https://github.com/libsdl-org/SDL_mixer
 Source0:	https://github.com/libsdl-org/SDL_mixer/releases/download/release-%{version}/%{name}-%{version}.tar.gz
-BuildRequires:		cmake
-BuildRequires:		make
-BuildRequires:		perl
-BuildRequires:		pkgconfig(flac)
-BuildRequires:		pkgconfig(fluidsynth) >= 2.2.0
-BuildRequires:		pkgconfig(libgme)
-BuildRequires:		pkgconfig(libmpg123)
-BuildRequires:		pkgconfig(libxmp)
-BuildRequires:		pkgconfig(opusfile)
-BuildRequires:		pkgconfig(sdl3) >= 3.4.0
-BuildRequires:		pkgconfig(vorbis)
-BuildRequires:		pkgconfig(wavpack)
+BuildRequires:	cmake >= 3.16
+BuildRequires:	make
+BuildRequires:	perl
+BuildRequires:	pkgconfig(flac)
+BuildRequires:	pkgconfig(fluidsynth) >= 2.2.0
+BuildRequires:	pkgconfig(libgme)
+BuildRequires:	pkgconfig(libmpg123)
+BuildRequires:	pkgconfig(libxmp)
+BuildRequires:	pkgconfig(opusfile)
+BuildRequires:	pkgconfig(sdl3) >= 3.4.0
+BuildRequires:	pkgconfig(vorbis)
+BuildRequires:	pkgconfig(wavpack)
 
 %description
 This is an audio management library. It provides decoding of many popular
